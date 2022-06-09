@@ -1,7 +1,7 @@
 ⚙️ You can build smartmontools (smartctl) from source by running this command:
 
 ```
-wget -qO- https://raw.githubusercontent.com/0xDiSk/NVMe-SSD-HDD-S.M.A.R.T-Monitoring/main/smartmontool-build.sh | sh
+wget -qO- https://raw.githubusercontent.com/0xDiSk/NVMe-SSD-HDD-S.M.A.R.T-Monitoring/main/smartmontools-build.sh | sh
 ```
 
 ❓ How to verify smartctl is installed?
