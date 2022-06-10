@@ -1,7 +1,13 @@
-⚙️ You can build smartmontools (smartctl) from source by running this command:
+⚙️ You can build smartmontools (smartctl) from source by running these commands:
 
 ```
-wget -qO- https://raw.githubusercontent.com/0xDiSk/NVMe-SSD-HDD-S.M.A.R.T-Monitoring/main/smartmontools-build.sh | sh
+apt-get -y install automake
+git clone https://github.com/smartmontools/smartmontools.git
+cd smartmontools/smartmontools
+./autogen.sh
+./configure --with-nvme-devicescan
+make
+sudo make install
 ```
 
 ❓ How to verify smartctl is installed?
